@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>modules_debug_notices</name>
+    <displayName><![CDATA[Modules Debug Notices]]></displayName>
+    <version><![CDATA[1.0.0]]></version>
+    <description><![CDATA[Oculta el bot&oacute;n de activar depuraci&oacute;n en la pantalla de error y registra qui&eacute;n activa/desactiva el modo debug, con aviso por correo.]]></description>
+    <author><![CDATA[cartorse]]></author>
+    <tab><![CDATA[administration]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+</module>

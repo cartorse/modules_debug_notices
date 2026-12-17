@@ -1,0 +1,11 @@
+{
+    "name": "cartorse/modules_debug_notices",
+    "description": "Modules Debug Notices",
+    "type": "prestashop-module",
+    "license": "proprietary",
+    "autoload": {
+        "psr-4": {
+            "Modules\\DebugNotices\\": "src/"
+        }
+    }
+}

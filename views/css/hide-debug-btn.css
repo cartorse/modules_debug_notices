@@ -1,0 +1,4 @@
+/* Oculta el botón "Activar modo depuración" de la pantalla de error de PrestaShop 8/9. */
+form[action*="/errors/enable-debug-mode"] {
+    display: none !important;
+}

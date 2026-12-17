@@ -1,0 +1,10 @@
+services:
+  _defaults:
+    autowire: false
+    autoconfigure: false
+    public: false
+
+  modules_debug_notices.inject_hide_debug_btn_subscriber:
+    class: Modules\DebugNotices\EventSubscriber\InjectHideDebugBtnSubscriber
+    tags:
+      - { name: kernel.event_subscriber }
